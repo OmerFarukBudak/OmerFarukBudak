@@ -29,7 +29,7 @@ Masaüstü uygulamalardan coğrafi bilgi sistemlerine (CBS/GIS) kadar uzanan gen
 * **🗺️ MapApplication (Coğrafi Harita Uygulaması):** Leaflet.js, PostgreSQL ve PostGIS kullanarak geliştirdiğim, mekansal verilerin harita üzerinde dinamik olarak görselleştirildiği ve sorgulandığı web tabanlı CBS projesi.
 * **🌙 Kızılay Yardım Otomasyonu:** Python, Tkinter ve SQLite kullanarak geliştirdiğim, bağış ve stok takibi, personel yönetimi ve saha teslimat işlemlerini yürüten kapsamlı masaüstü otomasyonu.
 * **🎬 Film Atlası:** PHP ve MySQL ile kodladığım; kullanıcıların film/dizi keşfedip favorilerine ekleyebildiği, detaylı veritabanı işlemlerini barındıran dinamik web platformu.
-* **🛒 Market Personel Takip Sistemi:** C# ve MySQL entegrasyonu ile geliştirdiğim personel veritabanı yönetim sistemi.
+
 
 ### 📫 Bana Ulaşın
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ömer-faruk-budak-63941a286)
