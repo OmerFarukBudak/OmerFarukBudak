@@ -37,5 +37,5 @@ Masaüstü uygulamalardan coğrafi bilgi sistemlerine (CBS/GIS) kadar uzanan gen
 
 ---
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=OmerFarukBudak&show_icons=true&theme=radical" alt="GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=OmerFarukBudak&theme=radical" alt="GitHub Stats" />
 </p>
