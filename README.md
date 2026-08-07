@@ -32,7 +32,7 @@ Masaüstü uygulamalardan coğrafi bilgi sistemlerine (CBS/GIS) kadar uzanan gen
 * **🛒 Market Personel Takip Sistemi:** C# ve MySQL entegrasyonu ile geliştirdiğim personel veritabanı yönetim sistemi.
 
 ### 📫 Bana Ulaşın
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/SENIN_LINKEDIN_KULLANICI_ADIN)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ömer-faruk-budak-63941a286)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/omergraphy_)
 
 ---
